@@ -62,6 +62,7 @@ class _AppiadasScreenState extends State<AppiadasHome> {
 
   @override
   Widget build(BuildContext context) {
+    // O Scaffold fornece uma estrutura de design básica do projeto
     return Scaffold(
       //appBar: AppBar(title: Text("Appiadas")),
 
